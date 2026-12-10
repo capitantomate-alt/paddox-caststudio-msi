@@ -4,13 +4,13 @@ Programa para Windows para hacer la retransmisión de carreras de iRacing: cáma
 
 ## Descarga
 
-Versión 0.3.4: **[descargar paddox-caststudio-0.3.4.msi](https://github.com/capitantomate-alt/paddox-caststudio-msi/raw/main/paddox-caststudio-0.3.4.msi)** (64 MB).
+Versión 0.3.5: **[descargar paddox-caststudio-0.3.5.msi](https://github.com/capitantomate-alt/paddox-caststudio-msi/raw/main/paddox-caststudio-0.3.5.msi)** (64 MB).
 
 El instalador no lleva firma de Windows, así que puede salir el aviso de SmartScreen: «Más información» → «Ejecutar de todas formas».
 
 SHA-256 del instalador:
 
-    1d8ef74973961f4a9aa9095ebe9945409c5590c697161e6080cc309f8fa71834
+    d88d881fc055efb4910ec61a12db0e561d62c1f984e11b141db58d6026b1bf51
 
 ## Licencia
 

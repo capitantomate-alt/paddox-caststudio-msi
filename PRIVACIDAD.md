@@ -29,7 +29,7 @@ perfil se guardan **sin cifrar**.
 | Búsqueda del principal | Mensajes UDP en la red local (puerto 8765) |
 | Imagen y sonido de iRacing | NDI® en la red local, o SRT a la dirección que configures |
 | Órdenes de escenas y fuentes | OBS, por su WebSocket |
-| Consulta y descarga de versiones nuevas | GitHub (Releases). GitHub ve tu dirección IP, como en cualquier descarga |
+| Consulta y descarga de versiones nuevas | GitHub. GitHub ve tu dirección IP, como en cualquier descarga |
 
 La ventana usa Microsoft Edge WebView2, que se rige por la
 [declaración de privacidad de Microsoft](https://privacy.microsoft.com/privacystatement) y los ajustes de diagnóstico

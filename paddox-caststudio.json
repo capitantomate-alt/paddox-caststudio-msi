@@ -1,0 +1,20 @@
+{
+  "version": "0.3.5",
+  "date": "2026-12-10T17:03:25.17353+01:00",
+  "program": {
+    "sha256": "c27c8bfce09a80d951e6934e1582a2b796f5ff934633241c775df3c9dba5e5ac",
+    "size": 74531813
+  },
+  "package": {
+    "sha256": "34183bd1c093e354c2864d2b0b0fc73d0a57e5574520f29168747188fde61725",
+    "size": 67942617
+  },
+  "installer": {
+    "sha256": "d88d881fc055efb4910ec61a12db0e561d62c1f984e11b141db58d6026b1bf51",
+    "size": 66899968
+  },
+  "notes": [
+    "El programa avisa en la pantalla de arranque cuando hay una versi\u00F3n nueva y la instala si lo pides."
+  ],
+  "signature": "o6UTgRytNkiJ4UIbrfIzHlqATZkLV1zJSyrrMU0rQEuLU4BqbM6exl2V2422RflRlfOxxhZCCSTKSA37FDYXuQ=="
+}
