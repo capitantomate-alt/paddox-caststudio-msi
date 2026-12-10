@@ -1,20 +1,20 @@
 {
-  "version": "0.3.5",
-  "date": "2026-12-10T17:03:25.17353+01:00",
+  "version": "0.4.0",
+  "date": "2026-12-10T17:07:12.719242+01:00",
   "program": {
-    "sha256": "c27c8bfce09a80d951e6934e1582a2b796f5ff934633241c775df3c9dba5e5ac",
-    "size": 74531813
+    "sha256": "d95cf3baf86140eca54d5d941618e9f8324d7148bf587939e5e76ff05f9abf2e",
+    "size": 74531593
   },
   "package": {
-    "sha256": "34183bd1c093e354c2864d2b0b0fc73d0a57e5574520f29168747188fde61725",
-    "size": 67942617
+    "sha256": "d7be5ba3c04dedcbe2b4cb9636993c214615059bd5442c156d49ba713d28d246",
+    "size": 67942421
   },
   "installer": {
-    "sha256": "d88d881fc055efb4910ec61a12db0e561d62c1f984e11b141db58d6026b1bf51",
-    "size": 66899968
+    "sha256": "4fceb36b74fddbb18cedae400df0d8d52ea4aab2caf8ba122fa6beeb226a84f7",
+    "size": 66895872
   },
   "notes": [
-    "El programa avisa en la pantalla de arranque cuando hay una versi\u00F3n nueva y la instala si lo pides."
+    "Primera versi\u00F3n que llega por la actualizaci\u00F3n autom\u00E1tica. El programa funciona igual que la 0.3.5."
   ],
-  "signature": "o6UTgRytNkiJ4UIbrfIzHlqATZkLV1zJSyrrMU0rQEuLU4BqbM6exl2V2422RflRlfOxxhZCCSTKSA37FDYXuQ=="
+  "signature": "sQjyLAw8AAoYOg73PeOGZBRLDykJKSOhWvNvjJbITLU6Gx2V2txBsztpKKB4J1z8OafTZ7HzqUHAz8jx2O9MKg=="
 }
