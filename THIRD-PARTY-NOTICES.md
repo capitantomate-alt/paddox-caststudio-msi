@@ -1,7 +1,7 @@
 # Avisos de terceros
 
-Paddox CastStudio incluye los componentes de terceros de esta lista. Cada uno se rige por su propia licencia, no por la
-licencia de Paddox CastStudio (`LICENSE`).
+TeamPaddox CastStudio incluye los componentes de terceros de esta lista. Cada uno se rige por su propia licencia, no por la
+licencia de TeamPaddox CastStudio (`LICENSE`).
 
 | Componente | Versión | Licencia | Titular |
 |---|---|---|---|
@@ -27,7 +27,7 @@ Avisos propios de .NET y ASP.NET Core: `dotnet-runtime-THIRD-PARTY-NOTICES.txt` 
 
 NDI® is a registered trademark of Vizrt NDI AB. <https://ndi.video/>
 
-Paddox CastStudio usa la librería de NDI® para enviar la imagen. No es un producto de NDI ni está patrocinado por NDI.
+TeamPaddox CastStudio usa la librería de NDI® para enviar la imagen. No es un producto de NDI ni está patrocinado por NDI.
 Al usar el programa aceptas, sobre la librería y los protocolos de NDI®:
 
 - no modificarlos;

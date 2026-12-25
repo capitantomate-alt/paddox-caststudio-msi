@@ -1,20 +1,27 @@
 {
-  "version": "0.4.0",
-  "date": "2026-12-10T17:07:12.719242+01:00",
+  "version": "0.5.0",
+  "date": "2026-12-25T22:07:40.652646+01:00",
   "program": {
-    "sha256": "d95cf3baf86140eca54d5d941618e9f8324d7148bf587939e5e76ff05f9abf2e",
-    "size": 74531593
+    "sha256": "b8e00eac6dab4e6e1d29e6f72ba515c1d614b6b0f0485904f70d230c5669f6d7",
+    "size": 77711878
   },
   "package": {
-    "sha256": "d7be5ba3c04dedcbe2b4cb9636993c214615059bd5442c156d49ba713d28d246",
-    "size": 67942421
+    "sha256": "c8ba1283b8716a00a23dbbf8eef3ac05358aeae36b13e05d7983eae254550fc0",
+    "size": 70483277
   },
   "installer": {
-    "sha256": "4fceb36b74fddbb18cedae400df0d8d52ea4aab2caf8ba122fa6beeb226a84f7",
-    "size": 66895872
+    "sha256": "fa118823ae584e8a62caa894fff0868e689942c23311642b0f862169da21fd44",
+    "size": 69402624
   },
   "notes": [
-    "Primera versi\u00F3n que llega por la actualizaci\u00F3n autom\u00E1tica. El programa funciona igual que la 0.3.5."
+    "Le Mans Ultimate adem\u00E1s de iRacing: torre, overlays de OBS, eventos, c\u00E1maras y repeticiones en cada PC.",
+    "Energ\u00EDa virtual de LMU en la tabla, la ficha del piloto y la torre de OBS, con las vueltas que le quedan a cada coche.",
+    "Los emisores NDI y SRT del secundario env\u00EDan la ventana y el sonido de Le Mans Ultimate; al arrancar se elige solo el simulador abierto.",
+    "Lector propio de iRacing, nuevo nombre (TeamPaddox CastStudio) y logo de TeamPaddox en la consola.",
+    "Manual de uso con capturas y preguntas frecuentes, sin internet: bot\u00F3n en el arranque y \u00AB?\u00BB en cada ventana.",
+    "\u00ABAcerca de\u00BB con autor, contacto, licencia y avisos de terceros; la vista previa de los overlays, transparente y con datos de ejemplo sin carrera.",
+    "Seguridad: una web abierta en el navegador ya no puede conectarse al programa ni darle \u00F3rdenes.",
+    "iRacing 2027 Season 1: nombres con tildes o en otros alfabetos y parrillas de m\u00E1s de 64 coches."
   ],
-  "signature": "sQjyLAw8AAoYOg73PeOGZBRLDykJKSOhWvNvjJbITLU6Gx2V2txBsztpKKB4J1z8OafTZ7HzqUHAz8jx2O9MKg=="
+  "signature": "lGDU9DTi5gwKB/9X5D\u002BZW5dGgCwzIRnKl\u002BH3qzutX6N6KvBhopIs\u002BQ5hY2pVSc3newQvb9COQO080IDPPl43fA=="
 }

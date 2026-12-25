@@ -1,18 +1,19 @@
 # Privacidad
 
-Paddox CastStudio no tiene cuentas, publicidad ni telemetría propia, y no envía datos a quien lo publica. Todo lo que
+TeamPaddox CastStudio no tiene cuentas, publicidad ni telemetría propia, y no envía datos a quien lo publica. Todo lo que
 sigue se queda en tus PCs o va a donde tú lo configures. Dudas sobre privacidad:
 <contact@teampaddox.com>.
 
 ## Qué lee
 
-- La memoria compartida que publica iRacing en el PC: telemetría y datos de la sesión, incluidos los **nombres, números
+- La memoria compartida que publica iRacing (o Le Mans Ultimate, `LMU_Data`) en el PC: telemetría y datos de la sesión, incluidos los **nombres, números
   de usuario y equipos de los pilotos** de la carrera.
 - Las imágenes de coche y casco que da el servicio local de iRacing (`127.0.0.1:32034`) y las pinturas de
   `Documentos\iRacing\paint`.
+- Con Le Mans Ultimate: su API local (`127.0.0.1:6397` y `6398`), solo en este PC, para cámaras y repeticiones.
 - Si usas el aviso de Trading Paints: si su programa está instalado y abierto, y sus archivos `output.txt` y
   `config.xml` en `%APPDATA%\TradingPaints Downloader\`. Puede abrirlo o, si lo pides, reiniciarlo.
-- Si envías imagen: la ventana de iRacing y solo su sonido.
+- Si envías imagen: la ventana del simulador (iRacing o Le Mans Ultimate) y solo su sonido.
 
 ## Qué guarda
 
@@ -27,7 +28,7 @@ perfil se guardan **sin cifrar**.
 |---|---|
 | Datos de carrera, órdenes de cámara y ajustes (incluidos nombre y contraseña de la sesión) | Entre tus PCs y a quien abra la consola o los overlays: puerto 8765 del principal, en la red local |
 | Búsqueda del principal | Mensajes UDP en la red local (puerto 8765) |
-| Imagen y sonido de iRacing | NDI® en la red local, o SRT a la dirección que configures |
+| Imagen y sonido del simulador | NDI® en la red local, o SRT a la dirección que configures |
 | Órdenes de escenas y fuentes | OBS, por su WebSocket |
 | Consulta y descarga de versiones nuevas | GitHub. GitHub ve tu dirección IP, como en cualquier descarga |
 
